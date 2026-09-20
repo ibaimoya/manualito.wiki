@@ -15,7 +15,7 @@ Guías y recursos de Manualito. Descubre cómo usar la aplicación y cómo funci
 
 ## Memoria
 
-Siete capítulos, del planteamiento a las conclusiones.
+Objetivos, fundamentos, desarrollo y conclusiones del proyecto.
 
 [Ver PDF](https://raw.githubusercontent.com/ibaimoya/manualito/6451fffe5725bc8d3d807ad3a3dbe94c30ce71d6/docs/thesis/pdf/memoria.pdf)
 
@@ -33,7 +33,7 @@ Siete capítulos, del planteamiento a las conclusiones.
 
 ## Anexos
 
-Seis documentos de apoyo, incluidos los dos manuales.
+Planificación, requisitos, diseño, manuales y sostenibilidad del proyecto.
 
 [Ver PDF](https://raw.githubusercontent.com/ibaimoya/manualito/6451fffe5725bc8d3d807ad3a3dbe94c30ce71d6/docs/thesis/pdf/anexos.pdf)
 
