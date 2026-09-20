@@ -1,4 +1,11 @@
-# Documentación de Manualito
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/ibaimoya/manualito/images/logos/manualito-dark.svg">
+    <img src="https://raw.githubusercontent.com/wiki/ibaimoya/manualito/images/logos/manualito-light.svg" alt="Manualito." width="280">
+  </picture>
+</p>
+
+<h2 align="center">Documentación</h2>
 
 Guías y recursos de Manualito. Descubre cómo usar la aplicación y cómo funciona por debajo.
 
