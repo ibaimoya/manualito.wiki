@@ -228,8 +228,8 @@ La búsqueda combina la similitud de las representaciones del texto con una clas
 <a name="eq-d-fusion"></a>
 
 ```math
-s(d)=\sum_{r\, :\, d\in r}\frac{1}{60+\operatorname{pos}_{r}(d)}
-\tag{D.1}
+s(d)=\sum_{r\, :\, d\in r}\frac{1}{60+\mathrm{pos}_{r}(d)}
+\qquad (D.1)
 ```
 
 En la ecuación [D.1](#eq-d-fusion), $d$ es un candidato y $pos_{r}(d)$ su posición en la clasificación $r$, comenzando en uno. El código utiliza la constante 60 y elimina repeticiones por contenido. La referencia explica el algoritmo, pero sus resultados experimentales no constituyen una medida de calidad de *Manualito*.
