@@ -142,11 +142,9 @@ Para una consulta $q$ y un fragmento $d$, una formulación habitual es:
 
 <a name="eq-teoria-bm25"></a>
 
-$$
-
+```math
 \operatorname{BM25}(q,d) = \sum_{t\in q}\operatorname{idf}(t)\, \frac{f(t,d)(k_1+1)} {f(t,d)+k_1\left(1-b+b\frac{|d|}{\overline{\ell}}\right)}. \tag{3.1}
-
-$$
+```
 
 En esta expresión, $f(t,d)$ cuenta las apariciones del término $t$ en el fragmento, $|d|$ es su longitud en términos y $\overline{\ell}$ es la longitud media de los fragmentos del conjunto de la búsqueda. El parámetro $k_1$ regula cuánto influye la repetición de un término antes de que su aportación se sature, mientras que $b$ controla la corrección por longitud. Esta corrección evita favorecer un fragmento solo por contener más texto [[28](https://www.staff.city.ac.uk/~sbrp622/papers/foundations_bm25_review.pdf)].
 
@@ -154,11 +152,9 @@ La función $\operatorname{idf}$ representa la frecuencia inversa de documento. 
 
 <a name="eq-teoria-idf"></a>
 
-$$
-
+```math
 \operatorname{idf}(t)= \ln\left(1+\frac{N-n_t+0{,}5}{n_t+0{,}5}\right), \tag{3.2}
-
-$$
+```
 
 donde $N$ es el número de fragmentos y $n_t$ indica cuántos contienen el término. En una colección ilustrativa sobre ajedrez, «enroque» recibiría más peso que «pieza» si apareciera en menos fragmentos. El resultado sigue siendo una puntuación para ordenar candidatos, por lo que encontrar la misma palabra no confirma que el pasaje resuelva la pregunta.
 
@@ -174,11 +170,9 @@ Una medida habitual es la *similitud coseno*, que compara la dirección de dos v
 
 <a name="eq-teoria-coseno"></a>
 
-$$
-
+```math
 \operatorname{sim}_{\cos}(\mathbf{u},\mathbf{v}) = \frac{\mathbf{u}\cdot\mathbf{v}}{\|\mathbf{u}\|\,\|\mathbf{v}\|} = \frac{\sum_{i=1}^{n}u_i v_i} {\sqrt{\sum_{i=1}^{n}u_i^2}\sqrt{\sum_{i=1}^{n}v_i^2}}. \tag{3.3}
-
-$$
+```
 
 El numerador es el producto escalar y el denominador normaliza el resultado según la longitud de ambos vectores. El valor se encuentra entre $-1$ y $1$, y vale $1$ cuando ambos apuntan en la misma dirección. En la búsqueda semántica se utiliza para ordenar los fragmentos según su cercanía a la consulta [[30](https://aclanthology.org/D19-1410/)]. Esa puntuación no es una probabilidad de que el fragmento contenga la regla correcta, ya que dos pasajes pueden tratar el mismo tema y establecer condiciones diferentes.
 
@@ -198,11 +192,9 @@ La fusión por rango recíproco, RRF, resuelve esta combinación utilizando las 
 
 <a name="eq-teoria-rrf"></a>
 
-$$
-
+```math
 \operatorname{RRF}(d)= \sum_{r\in\mathcal{R}_d}\frac{1}{c+\operatorname{pos}_r(d)}, \tag{3.4}
-
-$$
+```
 
 donde $\mathcal{R}_d$ reúne las listas en las que aparece el fragmento y $\operatorname{pos}_r(d)$ es su posición, empezando en $1$. La constante positiva $c$ suaviza la diferencia entre las primeras posiciones. Un fragmento recibe una aportación por cada lista en la que aparece, de modo que se favorecen los resultados bien situados en varias búsquedas [[33](https://plg.uwaterloo.ca/~gvcormac/cormacksigir09-rrf.pdf)], como se muestra en la figura [3.7](#fig-teoria-rrf).
 

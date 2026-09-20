@@ -355,10 +355,10 @@ Para estimar la parte del equipo consumida durante el proyecto se adopta una amo
 
 <a name="eq-a-0"></a>
 
-$$
+```math
 \text{Coste amortizado} = \text{Precio} \times
   \frac{204}{365 \times 4}
-$$
+```
 
 **Costes de licencias *software***
 
@@ -389,12 +389,12 @@ $259,00 \times 204/(365 \times 3)$ , que resulta en 48,25 €.
 
 <a name="eq-a-1"></a>
 
-$$
+```math
 \text{Horas estimadas} =
   \left(535 + \frac{2}{60}\right)
   \times \frac{204}{162}
   \simeq 673,75
-$$
+```
 
 Suponiendo que el equipo se utiliza durante esas horas, con una potencia media de 250 W y un precio de 0,15 €/kWh [[35](https://www.ocu.org/vivienda-y-energia/gas-luz/informe/precio-luz)], el coste estimado es de 25,27 €. De ese importe, 20,06 € corresponden al esfuerzo ya registrado y 5,21 € a la prolongación del mismo ritmo hasta la entrega. Esta aproximación no equivale a una medición del consumo ni añade horas al registro de los *Sprints*.
 

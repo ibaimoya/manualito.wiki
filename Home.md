@@ -9,8 +9,7 @@
 
 Guías y recursos de Manualito. Descubre cómo usar la aplicación y cómo funciona por debajo.
 
-> [!TIP]
-> Recomendamos leer la documentación en [docs.manualito.dev](https://docs.manualito.dev/), con buscador, gráficos interactivos y ampliación de figuras.
+> Recomendamos leer la documentación en **[docs.manualito.dev](https://docs.manualito.dev/)**, con buscador, gráficos interactivos y ampliación de figuras.
 
 [Probar Manualito](https://app.manualito.dev/) · [Web del proyecto](https://manualito.dev/)
 
